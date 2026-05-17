@@ -334,23 +334,17 @@ public async Task CanCreateServiceRequest_WithExpiredContract_ShouldReturnFalse(
 
 ## 📸 Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+<img width="1357" height="626" alt="1" src="https://github.com/user-attachments/assets/0c45e6fc-7bb9-4fe1-b623-bfb9569952f6" />
 
-### Contracts List with Search
-![Contracts List](screenshots/contracts-list.png)
+<img width="1235" height="563" alt="2" src="https://github.com/user-attachments/assets/ad80127f-1357-447d-8831-67d4fd03e5bc" />
 
-### Contract Details
-![Contract Details](screenshots/contract-details.png)
+<img width="1311" height="620" alt="3" src="https://github.com/user-attachments/assets/b64bf2aa-48ae-4241-8635-c65b0d8ee121" />
 
-### Create Contract Form
-![Create Contract](screenshots/create-contract.png)
+<img width="756" height="642" alt="4" src="https://github.com/user-attachments/assets/ddbcea8c-6b05-4354-9396-7a14e986cb59" />
 
-### Advanced Search
-![Advanced Search](screenshots/advanced-search.png)
+<img width="754" height="639" alt="5" src="https://github.com/user-attachments/assets/161eb625-8d86-4237-bf97-d734315e8c61" />
 
-### Database View
-![Database View](screenshots/database-view.png)
+<img width="1330" height="639" alt="6" src="https://github.com/user-attachments/assets/a7bd73fc-0641-4878-af42-2ccd2df72b7c" />
 
 ### Test Explorer (All Tests Passing)
 <img width="1190" height="587" alt="testings" src="https://github.com/user-attachments/assets/2455b1d2-ddc1-4ac5-81a7-5cf65ddfe4ec" />
