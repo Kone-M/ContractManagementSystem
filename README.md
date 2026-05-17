@@ -434,7 +434,7 @@ This is a student project for academic purposes. Contributions are not currently
 **Author:** Kone Moshapo
 
 - **GitHub**: [github.com/KoneMoshapo](https://github.com/KoneMoshapo)
-- **Email**: [kone.moshapo@example.com](mailto:kone.moshapo@example.com)
+- **Email**: [kone.moshapo@example.com](mailto:kone.moshapo@gmail.com)
 
 ---
 
@@ -473,7 +473,7 @@ This project is for educational purposes as part of an assignment submission.
 
 ---
 
-**© 2024 Kone Moshapo - Contract Management System**
+**© 2026 Kone Moshapo - Contract Management System**
 
 *Built with ASP.NET Core MVC | Tested with xUnit | Deployed on Localhost*
 ```
