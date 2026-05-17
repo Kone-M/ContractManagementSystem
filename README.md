@@ -1,6 +1,3 @@
-## README.md
-
-```markdown
 # 📄 Contract Management System
 
 A comprehensive web-based Contract Management System built with ASP.NET Core MVC, featuring contract tracking, service request management, PDF document handling, and currency conversion (USD to ZAR).
