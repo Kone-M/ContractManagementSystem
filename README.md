@@ -434,7 +434,7 @@ This is a student project for academic purposes. Contributions are not currently
 **Author:** Kone Moshapo
 
 - **GitHub**: [github.com/KoneMoshapo](https://github.com/KoneMoshapo)
-- **Email**: [kone.moshapo@example.com](mailto:kone.moshapo@gmail.com)
+- **Email**: [kone.moshapo@gmail.com](mailto:kone.moshapo@gmail.com)
 
 ---
 
