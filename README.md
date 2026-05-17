@@ -365,8 +365,7 @@ A full video demonstration of the application is available showing:
 7. **Currency Conversion** - USD to ZAR conversion demonstration
 8. **Unit Tests** - Running all tests in Test Explorer
 
-📹 **Video Link**: [Insert YouTube or submission link here]
-
+📹 **Video available**
 ---
 
 ## 📝 Submission Details
